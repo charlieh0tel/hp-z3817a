@@ -10,3 +10,10 @@ Designed in KiCad 10. Custom symbols, footprints and 3D models come from
 `git-lfs`) and set the KiCad path variable `CH_KICAD` to the clone.
 
 Split out of [ee_stuff](https://github.com/charlieh0tel/ee_stuff) with history.
+
+## License
+
+`z3817a/`, the reverse-engineered schematic, is
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), as its
+[README](z3817a/README.md) says.  Everything else is under the BSD
+3-Clause [LICENSE](LICENSE).
